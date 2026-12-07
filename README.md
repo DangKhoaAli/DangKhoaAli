@@ -1,24 +1,21 @@
 <!-- Neural Orbit HUD — separate panels and real navigation links. -->
 <p align="center">
-  <a href="#profile-details"><img src="./assets/hud-hero-nav.svg" width="100%" alt="Đăng Khoa — AI / Research / Engineering. View profile details." /></a><br/>
-  <a href="https://github.com/DangKhoaAli/EntityFlow"><img src="./assets/nav-entityflow.svg" width="32.5%" alt="Open EntityFlow repository (private)" /></a>
-  <a href="https://github.com/Irthn1311/PACT-ANN-Paper"><img src="./assets/nav-pact-ann.svg" width="32.5%" alt="Open PACT-ANN repository (private)" /></a>
-  <a href="#mathmate"><img src="./assets/nav-mathmate.svg" width="32.5%" alt="MathMate — repository link pending; view project note" /></a>
-</p>
-<p align="center">
-  <a href="#profile-details"><img src="./assets/hud-about.svg" width="50%" alt="About me — read profile details" /></a>
-  <a href="#focus-and-toolkit"><img src="./assets/hud-focus.svg" width="47%" alt="Focus areas — explore interests" /></a>
-</p>
-<p align="center">
-  <a href="#project-links"><img src="./assets/hud-project-heading.svg" width="100%" alt="Featured Projects — project links" /></a><br/>
-  <a href="https://github.com/DangKhoaAli/EntityFlow"><img src="./assets/hud-entityflow.svg" width="32.5%" alt="EntityFlow — open repository (private)" /></a>
-  <a href="https://github.com/Irthn1311/PACT-ANN-Paper"><img src="./assets/hud-pact-ann.svg" width="32.5%" alt="PACT-ANN — open repository (private)" /></a>
-  <a href="#mathmate"><img src="./assets/hud-mathmate.svg" width="32.5%" alt="MathMate — repository link pending" /></a>
-</p>
-<p align="center">
-  <a href="#focus-and-toolkit"><img src="./assets/hud-toolkit.svg" width="34%" alt="Engineering toolkit — read details" /></a>
-  <a href="#profile-details"><img src="./assets/hud-mission.svg" width="32%" alt="Current mission — read profile details" /></a>
-  <a href="https://github.com/DangKhoaAli?tab=overview"><img src="./assets/hud-glance.svg" width="32%" alt="At a glance — open GitHub activity" /></a>
+  <a href="#profile-details"><img src="./assets/hud-hero-nav.svg" width="98%" alt="Đăng Khoa — AI / Research / Engineering. View profile details." /></a><br/>
+  <a href="https://github.com/DangKhoaAli/EntityFlow"><img src="./assets/nav-entityflow.svg" width="32.3%" alt="Open EntityFlow repository (private)" /></a>
+  <a href="https://github.com/Irthn1311/PACT-ANN-Paper"><img src="./assets/nav-pact-ann.svg" width="32.3%" alt="Open PACT-ANN repository (private)" /></a>
+  <a href="#mathmate"><img src="./assets/nav-mathmate.svg" width="32.3%" alt="MathMate — repository link pending; view project note" /></a>
+<br/>
+  <a href="#profile-details"><img src="./assets/hud-about.svg" width="49%" alt="About me — read profile details" /></a>
+  <a href="#focus-and-toolkit"><img src="./assets/hud-focus.svg" width="49%" alt="Focus areas — explore interests" /></a>
+<br/>
+  <a href="#project-links"><img src="./assets/hud-project-heading.svg" width="98%" alt="Featured Projects — project links" /></a><br/>
+  <a href="https://github.com/DangKhoaAli/EntityFlow"><img src="./assets/hud-entityflow.svg" width="32.3%" alt="EntityFlow — open repository (private)" /></a>
+  <a href="https://github.com/Irthn1311/PACT-ANN-Paper"><img src="./assets/hud-pact-ann.svg" width="32.3%" alt="PACT-ANN — open repository (private)" /></a>
+  <a href="#mathmate"><img src="./assets/hud-mathmate.svg" width="32.3%" alt="MathMate — repository link pending" /></a>
+<br/>
+  <a href="#focus-and-toolkit"><img src="./assets/hud-toolkit.svg" width="32.3%" alt="Engineering toolkit — read details" /></a>
+  <a href="#profile-details"><img src="./assets/hud-mission.svg" width="32.3%" alt="Current mission — read profile details" /></a>
+  <a href="https://github.com/DangKhoaAli?tab=overview"><img src="./assets/hud-glance.svg" width="32.3%" alt="At a glance — open GitHub activity" /></a>
 </p>
 
 ### Project links
