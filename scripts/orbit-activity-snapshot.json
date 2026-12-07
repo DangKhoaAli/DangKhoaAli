@@ -1,10 +1,8 @@
 {
   "updated": "2026-12-07",
-  "commits": 283,
+  "commits": 284,
   "prs": 3,
-  "current": 1,
-  "longest": 5,
-  "total": 294,
+  "total": 295,
   "weeks": [
     {
       "contributionDays": [
@@ -2038,7 +2036,7 @@
         },
         {
           "date": "2026-12-07",
-          "contributionCount": 32,
+          "contributionCount": 33,
           "weekday": 1
         }
       ]
@@ -2047,33 +2045,29 @@
   "languages": [
     {
       "name": "Jupyter Notebook",
-      "display": "71.9",
-      "width": 319.36
+      "bytes": 84904176
     },
     {
       "name": "Python",
-      "display": "25.2",
-      "width": 111.79
+      "bytes": 29719702
     },
     {
       "name": "HTML",
-      "display": "2.7",
-      "width": 11.84
+      "bytes": 3149083
     },
     {
       "name": "Java",
-      "display": "0.2",
-      "width": 0.97
+      "bytes": 258520
     },
     {
       "name": "Shell",
-      "display": "0.0",
-      "width": 0.03
+      "bytes": 8607
     },
     {
       "name": "PowerShell",
-      "display": "0.0",
-      "width": 0.01
+      "bytes": 2335
     }
-  ]
+  ],
+  "current": 1,
+  "longest": 5
 }
