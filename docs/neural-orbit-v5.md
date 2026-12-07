@@ -4,7 +4,7 @@
 - Read `scripts/design-tokens.json` for the palette, typography, spacing and motion.
 - Edit existing project text only in `scripts/orbit-content.json`; current values and notes are preserved.
 - Run `node scripts/build-profile.cjs` to regenerate static SVGs.
-- Run `node scripts/update-profile-metrics.cjs --render-snapshot` if supported by the updater, or use its existing scheduled GitHub API workflow to refresh real activity. No private metrics are invented.
+- Use the existing scheduled GitHub API workflow to refresh real activity. No private metrics are invented.
 - Run `python3 scripts/validate-profile.py` to validate XML, local references, contrast, glyph coverage, type sizes and file-size limits.
 - Browser QA: `npm install --no-save playwright@1.51.1`, `npx playwright install chromium`, then `node scripts/render-profile-qa.cjs`. Screenshots are written to `render-tests/` and uploaded by the Profile render QA workflow.
 
