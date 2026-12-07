@@ -1,0 +1,27 @@
+{
+  "heading": {
+    "path": "ofl/bevietnampro/BeVietnamPro-SemiBold.ttf",
+    "sha": "b25bad31fe8984d5db6cbce61a23323bbb68bc97",
+    "axes": {}
+  },
+  "body": {
+    "path": "ofl/bevietnampro/BeVietnamPro-Regular.ttf",
+    "sha": "dfa34c09fe2bae0626e00aa3265af2119345c27b",
+    "axes": {}
+  },
+  "serif": {
+    "path": "ofl/newsreader/Newsreader-Italic[opsz,wght].ttf",
+    "sha": "d25879656a601d44c49836f9e773d100190c62e1",
+    "axes": {
+      "wght": 400,
+      "opsz": 18
+    }
+  },
+  "mono": {
+    "path": "ofl/jetbrainsmono/JetBrainsMono[wght].ttf",
+    "sha": "aa310be8b717fe3774f9444dd89d5f4101cc6d10",
+    "axes": {
+      "wght": 400
+    }
+  }
+}

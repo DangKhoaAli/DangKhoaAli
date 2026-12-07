@@ -41,7 +41,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/orbit-v4/metrics-*.svg assets/orbit-v4/snake-*.svg
+          git add assets/orbit-v4/metrics-*.svg assets/orbit-v4/snake-*.svg scripts/orbit-activity-snapshot.json
           if git diff --cached --quiet; then
             echo "No profile data changes"
           else

@@ -1,0 +1,177 @@
+{
+  "projects": [
+    {
+      "id": "entityflow",
+      "title": "EntityFlow",
+      "state": "ACTIVE / PERSONAL",
+      "desc": [
+        "Product entity",
+        "resolution across",
+        "data sources."
+      ],
+      "metrics": [
+        [
+          "100%",
+          "Candidate recall"
+        ],
+        [
+          "97.85%",
+          "Matching F1"
+        ]
+      ],
+      "context": [
+        "Abt-Buy validation",
+        "Distinct pilot configurations"
+      ],
+      "tags": [
+        "Python",
+        "DuckDB",
+        "scikit-learn"
+      ],
+      "extra": "4.67× all-pairs inference",
+      "extra2": "Splink C8 / same scores",
+      "alt": "Personal engineering project. Abt-Buy validation: adaptive character candidate recall 100%; Ridge19 + Graph97 F1 97.85%. Grouped Legacy Splink C8 all-pairs inference 4.67x versus Direct Legacy. Not independent test results."
+    },
+    {
+      "id": "pact-ann",
+      "title": "PACT-ANN",
+      "state": "RESEARCH / TEAM",
+      "desc": [
+        "Approximate",
+        "nearest neighbor",
+        "graph search."
+      ],
+      "metrics": [
+        [
+          "Recall@10",
+          "Quality metric"
+        ],
+        [
+          "QPS",
+          "Throughput metric"
+        ]
+      ],
+      "context": [
+        "Research in progress",
+        "Results not disclosed here"
+      ],
+      "tags": [
+        "C++",
+        "ANN",
+        "Benchmarking"
+      ],
+      "extra": "Multi-dataset research",
+      "extra2": "Unpublished team work",
+      "alt": "Team research on approximate nearest neighbor search. Recall at 10 and queries per second are evaluation metrics, not claimed results. Unpublished results not displayed."
+    },
+    {
+      "id": "mathmate",
+      "title": "MathMate",
+      "state": "ACTIVE / CONTRIBUTOR",
+      "desc": [
+        "Education and",
+        "university exam",
+        "support system."
+      ],
+      "metrics": [
+        [
+          "01-09",
+          "Foundation phases"
+        ],
+        [
+          "v1.0.0",
+          "API contract"
+        ]
+      ],
+      "context": [
+        "Project-wide milestones",
+        "Not individual achievements"
+      ],
+      "tags": [
+        "Python",
+        "FastAPI",
+        "Next.js"
+      ],
+      "extra": "Team contribution",
+      "extra2": "Public repository",
+      "alt": "MathMate education management and entrance exam support. Team project; contributor. Foundation phases 01 through 09 and API v1.0.0 are project milestones."
+    }
+  ],
+  "about": [
+    "I am an IT student focused on AI,",
+    "algorithms and software engineering.",
+    "I build practical systems through",
+    "research, testing and refinement."
+  ],
+  "focus": [
+    [
+      "AI Systems",
+      "M0 20L20 0 40 20 20 40Z M20 0V40 M0 20H40"
+    ],
+    [
+      "Algorithms",
+      "M0 37L12 10 25 25 40 0 M0 37L40 0"
+    ],
+    [
+      "Software Engineering",
+      "M10 3L0 20 10 37 M30 3L40 20 30 37 M25 0L15 40"
+    ],
+    [
+      "Research",
+      "M14 0H26 M17 0V13L4 34Q4 40 12 40H28Q36 40 36 34L23 13V0 M10 28H30"
+    ]
+  ],
+  "groups": [
+    [
+      "LANGUAGES",
+      [
+        "Python",
+        "C++",
+        "Java",
+        "JavaScript"
+      ]
+    ],
+    [
+      "AI / DATA",
+      [
+        "scikit-learn",
+        "Pandas",
+        "DuckDB"
+      ]
+    ],
+    [
+      "TOOLS",
+      [
+        "Git",
+        "Linux",
+        "GitHub Actions"
+      ]
+    ]
+  ],
+  "links": [
+    [
+      "portfolio",
+      "Portfolio",
+      "GITHUB PROJECTS",
+      "M2 7H30V29H2Z M2 7L16 0 30 7"
+    ],
+    [
+      "cv",
+      "CV",
+      "NOT ADDED",
+      "M4 0H24L32 8V32H4Z M24 0V8H32 M10 15H26 M10 22H26"
+    ],
+    [
+      "linkedin",
+      "LinkedIn",
+      "NOT ADDED",
+      "M3 3H30V30H3Z M10 15V25 M10 10V11 M16 25V15 M16 19Q26 10 26 21V25"
+    ],
+    [
+      "email",
+      "Email",
+      "GET IN TOUCH",
+      "M0 5H34V29H0Z M0 5L17 18 34 5"
+    ]
+  ]
+}

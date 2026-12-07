@@ -1,0 +1,87 @@
+{
+  "font": {
+    "display": "Be Vietnam Pro SemiBold",
+    "body": "Be Vietnam Pro Regular",
+    "tagline": "Newsreader Italic",
+    "mono": "JetBrains Mono",
+    "fallback": "system-ui, sans-serif",
+    "sizes": [
+      12,
+      16,
+      20,
+      28,
+      64
+    ],
+    "lineHeight": {
+      "body": 1.5,
+      "title": 1.15
+    },
+    "monoTracking": 0.08
+  },
+  "space": {
+    "grid": 8,
+    "padding": 32,
+    "smallPadding": 24,
+    "gap": 24,
+    "radius": 16,
+    "labelToTitle": 12,
+    "titleToBody": 12,
+    "bodyToStats": 24,
+    "statsToTags": 16,
+    "tagsToLink": 16,
+    "tagGap": 8,
+    "tagHeight": 28,
+    "statHeight": 72
+  },
+  "motion": {
+    "stagger": 0.04,
+    "dot": 2.4,
+    "orbit": 30,
+    "shimmer": 6,
+    "arrow": 5,
+    "border": 12,
+    "mission": 8,
+    "tileStagger": 0.08,
+    "snake": 42
+  },
+  "themes": {
+    "dark": {
+      "bg": "#070B14",
+      "bg2": "#0D1526",
+      "card": "#0F1B33",
+      "text": "#E6EDF7",
+      "muted": "#8FA3BF",
+      "cyan": "#22D3EE",
+      "indigo": "#6366F1",
+      "violet": "#A78BFA",
+      "edge": "#243955",
+      "grid": "#7592B5",
+      "levels": [
+        "#14223b",
+        "#15566b",
+        "#177f97",
+        "#1cb5cf",
+        "#22d3ee"
+      ]
+    },
+    "light": {
+      "bg": "#F5F8FF",
+      "bg2": "#E8F0FF",
+      "card": "#FFFFFF",
+      "text": "#16243B",
+      "muted": "#435873",
+      "cyan": "#006F83",
+      "indigo": "#4F46E5",
+      "violet": "#6745B6",
+      "edge": "#C3D3EB",
+      "grid": "#587BAC",
+      "levels": [
+        "#E4ECF8",
+        "#BEDDE7",
+        "#83C2D4",
+        "#3D9CB7",
+        "#007F96"
+      ]
+    }
+  }
+}
