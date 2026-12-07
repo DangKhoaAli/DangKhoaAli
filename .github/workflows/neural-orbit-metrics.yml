@@ -1,0 +1,50 @@
+name: Neural Orbit - daily profile data
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/neural-orbit-metrics.yml'
+      - 'scripts/update-profile-metrics.cjs'
+  schedule:
+    - cron: '17 2 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: neural-orbit-profile-data
+  cancel-in-progress: false
+
+jobs:
+  metrics-and-snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout profile
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Check generator and test renderer
+        run: |
+          node --check scripts/build-profile.cjs
+          node --check scripts/update-profile-metrics.cjs
+          node scripts/update-profile-metrics.cjs --self-test
+          python3 scripts/validate-profile.py
+      - name: Fetch GitHub data and render SVGs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_READ_TOKEN: ${{ secrets.PROFILE_READ_TOKEN }}
+        run: node scripts/update-profile-metrics.cjs
+      - name: Validate SVG budget and markup
+        run: python3 scripts/validate-profile.py
+      - name: Publish updated metrics and snake
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/orbit-v4/metrics-*.svg assets/orbit-v4/snake-*.svg
+          if git diff --cached --quiet; then
+            echo "No profile data changes"
+          else
+            git commit -m "chore(profile): refresh GitHub activity"
+            git push origin HEAD:main
+          fi
